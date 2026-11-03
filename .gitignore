@@ -1,9 +1,8 @@
-venv/
+/.venv/
+/venv/
+/data/
+.env
 __pycache__/
 *.pyc
-*.pkl
-data/*.csv
-vision-ai/data/*.csv
 .vscode/
-.env
-links.txt
+.ruff_cache/

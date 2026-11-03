@@ -1,6 +1,7 @@
-opencv-python
-numpy
-pandas
-scikit-learn
-streamlit
-paho-mqtt
+opencv-python>=4.8,<5
+numpy>=1.24,<3
+pandas>=2,<3
+scikit-learn>=1.3,<2
+streamlit>=1.50,<2
+paho-mqtt>=2,<3
+groq>=0.20,<1
